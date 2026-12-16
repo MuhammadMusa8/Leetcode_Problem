@@ -1,0 +1,7 @@
+# LeetCode Problems
+
+One LeetCode problem a day, solved in Python, with a few notes on how I approached it.
+
+| Day | Date | Problem |
+| --- | --- | --- |
+| 1 | 2026-12-16 | [Two Sum](2026-12-16/solution.py) |
