@@ -6,3 +6,4 @@ One LeetCode problem a day, solved in Python, with a few notes on how I approach
 | --- | --- | --- |
 | 1 | 2026-12-16 | [Two Sum](2026-12-16/solution.py) |
 | 2 | 2026-12-17 | [Reverse a String](2026-12-17/solution.py) |
+| 3 | 2026-12-18 | [Valid Palindrome](2026-12-18/solution.py) |
