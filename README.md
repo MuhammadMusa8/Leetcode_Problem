@@ -8,3 +8,4 @@ One LeetCode problem a day, solved in Python, with a few notes on how I approach
 | 2 | 2026-12-17 | [Reverse a String](2026-12-17/solution.py) |
 | 3 | 2026-12-18 | [Valid Palindrome](2026-12-18/solution.py) |
 | 4 | 2026-12-20 | [FizzBuzz](2026-12-20/solution.py) |
+| 5 | 2026-12-21 | [Valid Parentheses](2026-12-21/solution.py) |

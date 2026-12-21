@@ -1,0 +1,15 @@
+def is_valid(s):
+    pairs = {")": "(", "]": "[", "}": "{"}
+    stack = []
+    for c in s:
+        if c in pairs:
+            if not stack or stack.pop() != pairs[c]:
+                return False
+        else:
+            stack.append(c)
+    return not stack
+
+
+print(is_valid("()[]{}"))  # True
+print(is_valid("(]"))      # False
+print(is_valid("{[()]}"))  # True
