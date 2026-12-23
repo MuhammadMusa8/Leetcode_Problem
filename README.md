@@ -9,3 +9,4 @@ One LeetCode problem a day, solved in Python, with a few notes on how I approach
 | 3 | 2026-12-18 | [Valid Palindrome](2026-12-18/solution.py) |
 | 4 | 2026-12-20 | [FizzBuzz](2026-12-20/solution.py) |
 | 5 | 2026-12-21 | [Valid Parentheses](2026-12-21/solution.py) |
+| 6 | 2026-12-23 | [Running Sum of 1d Array](2026-12-23/solution.py) |
