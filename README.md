@@ -11,3 +11,4 @@ One LeetCode problem a day, solved in Python, with a few notes on how I approach
 | 5 | 2026-12-21 | [Valid Parentheses](2026-12-21/solution.py) |
 | 6 | 2026-12-23 | [Running Sum of 1d Array](2026-12-23/solution.py) |
 | 7 | 2026-12-25 | [Length of Last Word](2026-12-25/solution.py) |
+| 8 | 2026-12-26 | [Contains Duplicate](2026-12-26/solution.py) |
