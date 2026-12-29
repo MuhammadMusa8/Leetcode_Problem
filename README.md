@@ -14,3 +14,4 @@ One LeetCode problem a day, solved in Python, with a few notes on how I approach
 | 8 | 2026-12-26 | [Contains Duplicate](2026-12-26/solution.py) |
 | 9 | 2026-12-27 | [Valid Anagram](2026-12-27/solution.py) |
 | 10 | 2026-12-28 | [Fibonacci Number](2026-12-28/solution.py) |
+| 11 | 2026-12-29 | [Palindrome Number](2026-12-29/solution.py) |
