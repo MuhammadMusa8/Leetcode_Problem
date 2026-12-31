@@ -16,3 +16,4 @@ One LeetCode problem a day, solved in Python, with a few notes on how I approach
 | 10 | 2026-12-28 | [Fibonacci Number](2026-12-28/solution.py) |
 | 11 | 2026-12-29 | [Palindrome Number](2026-12-29/solution.py) |
 | 12 | 2026-12-30 | [Count Primes](2026-12-30/solution.py) |
+| 13 | 2026-12-31 | [Best Time to Buy and Sell Stock](2026-12-31/solution.py) |
