@@ -18,3 +18,4 @@ One LeetCode problem a day, solved in Python, with a few notes on how I approach
 | 12 | 2026-12-30 | [Count Primes](2026-12-30/solution.py) |
 | 13 | 2026-12-31 | [Best Time to Buy and Sell Stock](2026-12-31/solution.py) |
 | 14 | 2027-01-01 | [Missing Number](2027-01-01/solution.py) |
+| 15 | 2027-01-02 | [Single Number](2027-01-02/solution.py) |
